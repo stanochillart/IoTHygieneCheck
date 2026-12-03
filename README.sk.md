@@ -14,4 +14,6 @@ Telefón stojí uprostred zóny a počúva. Adresy sa rozsvietia len vtedy, keď
 
 **[Stiahnuť IoTHygieneCheck](https://github.com/stanochillart/IoTHygieneCheck/releases/download/v1.0/IoTHygieneCheck-1.0.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

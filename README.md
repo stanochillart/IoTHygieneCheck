@@ -14,4 +14,6 @@ The phone stands in the zone and writes down only what answers. Name, port, and 
 
 **[Download IoTHygieneCheck](https://github.com/stanochillart/IoTHygieneCheck/releases/download/v1.0/IoTHygieneCheck-1.0.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
